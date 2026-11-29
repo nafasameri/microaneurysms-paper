@@ -1,0 +1,11 @@
+﻿from pathlib import Path
+p=Path('fundus_ma_review/article_en_recent.md')
+s=p.read_text(encoding='utf-8')
+s+='''
+A multi-lesion SegNet proposed by Pappu and colleagues reported MA AUPR of 0.495 and mean AUPR of 0.698 across the evaluated classes on IDRiD. The difference reinforces the need to present the MA result separately rather than infer it from a multiclass average. Kou and colleagues evaluated an enhanced residual U-Net for MAs and exudates, raising a complementary question: a shared architecture may improve one lesion while trading off performance on another. Comparison with Yin and colleagues requires the same data split, annotation version and MA-specific metric, not only the IDRiD label [Pappu et al., 2022](https://doi.org/10.1002/ima.22723); [Kou et al., 2020](https://doi.org/10.1109/ACCESS.2020.3029117).
+
+Wang and colleagues combined cross-spatial attention with multiscale fusion in CSAFNet and reported improvements in F1 and IoU on IDRiD relative to the comparators chosen in their study. The precise reference method and whether improvement is relative or expressed in percentage points must be checked in the full report; the abstract alone should not be used to create a numerical ranking. Architectural ablations and untouched external evaluation are needed to separate effects of attention, preprocessing and model capacity [Wang et al., 2026](https://doi.org/10.1515/bmt-2025-0495).
+
+DDR includes a lesion-segmentation component and other screening tasks; the total number of photographs in the resource is therefore not the number with pixel-level MA labels [Li et al., 2019](https://doi.org/10.1016/j.ins.2019.06.011). Refined IDRiD corrects and expands annotations on the original images. Its value lies in studying labels and anatomy, but its images must not be treated as independent of original IDRiD merely because the masks differ [Chankhachon et al., 2026](https://doi.org/10.3390/data11020030). Furtado’s methodological analysis cautions that lesion localization and segmentation have sometimes been conflated in the literature, making explicit output definitions and false-positive reporting essential [Furtado, 2020](https://doi.org/10.4236/ojmi.2020.104016).
+'''
+p.write_text(s,encoding='utf-8')

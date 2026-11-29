@@ -1,0 +1,26 @@
+﻿from pathlib import Path
+p=Path('fundus_ma_review')
+intro='''# Retinal microaneurysm segmentation in colour fundus imaging
+
+## Abstract
+
+Retinal microaneurysms are small and sparsely distributed lesions whose localization and delineation may support diabetic retinopathy assessment. Their segmentation in colour fundus photographs is complicated by limited contrast, resemblance to vascular structures, extreme pixel imbalance and uncertainty in reference annotations. This narrative review examines classical candidate-based methods, encoder–decoder networks, multiscale and attention mechanisms, limited-supervision strategies and foundation models, with emphasis on recent studies. We compare reported outcomes while distinguishing pixel overlap, lesion-level detection and clinical endpoints. Differences in image sampling, dataset partition, annotation protocols and false-positive constraints prevent direct ranking of results across studies. We discuss patch-level leakage, ambiguity in annotation and domain shift, and propose a reporting framework based on patient-disjoint data, full-image evaluation, MA-specific performance and independently assembled external cohorts. A transparent search of the 2016–2026 literature yielded a preliminary candidate inventory; incomplete de-duplication and full-text screening mean that this is a narrative rather than a systematic review. Stronger evaluation and prospective workflow studies are needed before better segmentation can be interpreted as clinical benefit.
+
+## Introduction
+
+Microaneurysms (MAs) are early visible manifestations of diabetic retinopathy and a demanding small-object target. Algorithms can return image-level disease labels, candidate lesion locations, semantic masks or instance masks. These tasks differ in annotation requirements and in the errors they expose: identifying an approximate centre is not equivalent to outlining a lesion, and high pixel overlap on large objects need not imply recovery of the faintest lesions. A credible review therefore interprets the model output and the unit of evaluation before comparing numerical performance.
+
+MA pixels constitute a very small part of a high-resolution photograph. A background-only classifier can have high pixel accuracy while identifying no lesions; the whole-image baseline in the patch-based study of Atada and colleagues illustrates this particular failure [Atada et al.](https://doi.org/10.1186/s40942-026-00919-x). Imaging quality, lesion distribution, disease spectrum and graders’ decisions add sources of variation. The field’s progress is best assessed by combining method comparison with scrutiny of data provenance, reference uncertainty, generalization and clinical use.
+
+## Scope and evidence selection
+
+We narratively synthesize studies of MA detection or segmentation relevant to colour fundus photography between 28 November 2016 and 28 November 2026. Four exploratory OpenAlex queries combined microaneurysm, retinal or diabetic retinopathy lesions, segmentation and fundus terms; each retrieved up to 100 relevance-ranked records. Automatic filtering yielded 151 candidate records, supplemented by targeted searches of primary publications and dataset descriptions. The candidate set includes duplicate records, reviews, detection-only reports and work outside the target modality. Independent duplicate screening, full-text retrieval and eligibility decisions for all records have not been completed. The review is therefore neither exhaustive nor a systematic review or meta-analysis, and 151 should not be interpreted as the count of included studies. The inventory at the end of this file preserves candidates for subsequent screening, not as evidence that each was included.
+'''
+outro='''
+## Conclusions and future directions
+
+Published work has moved from feature-engineered candidate detectors to multiscale encoder–decoder networks, transformer components, learning from partially labelled data and interactive foundation models. No family can be declared superior from unadjusted cross-paper scores. Image resolution, sample selection, annotation conventions, label budget and external test conditions all shape the result. Comparative studies should fix these choices, report seeds and uncertainty, and make training and inference costs available. Consistent reference definitions for lesion matching would help interpret both pixel masks and candidate-based systems.
+
+Progress towards application will require patient-disjoint data provenance, reference annotations that capture expert disagreement, representative lesion-negative images, prespecified lesion sensitivity at false-positive operating points and external evaluation that remains untouched during model selection. Prospective multi-centre studies should measure whether outputs change clinician decisions or annotation workload rather than infer benefit from overlap alone. The candidate inventory and the research questions here are a starting point for full systematic screening, independent quality assessment and a journal-specific submission.
+'''
+(p/'article_en_intro.md').write_text(intro,encoding='utf-8');(p/'article_en_end.md').write_text(outro,encoding='utf-8')

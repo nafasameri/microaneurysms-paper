@@ -1,0 +1,6 @@
+
+## Conclusions and future directions
+
+Published work has moved from feature-engineered candidate detectors to multiscale encoder–decoder networks, transformer components, learning from partially labelled data and interactive foundation models. No family can be declared superior from unadjusted cross-paper scores. Image resolution, sample selection, annotation conventions, label budget and external test conditions all shape the result. Comparative studies should fix these choices, report seeds and uncertainty, and make training and inference costs available. Consistent reference definitions for lesion matching would help interpret both pixel masks and candidate-based systems.
+
+Progress towards application will require patient-disjoint data provenance, reference annotations that capture expert disagreement, representative lesion-negative images, prespecified lesion sensitivity at false-positive operating points and external evaluation that remains untouched during model selection. Prospective multi-centre studies should measure whether outputs change clinician decisions or annotation workload rather than infer benefit from overlap alone. The candidate inventory and the research questions here are a starting point for full systematic screening, independent quality assessment and a journal-specific submission.

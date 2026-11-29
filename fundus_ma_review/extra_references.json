@@ -1,0 +1,94 @@
+{
+  "https://doi.org/10.3390/data3030025": {
+    "title": "Indian Diabetic Retinopathy Image Dataset (IDRiD): A Database for Diabetic Retinopathy Screening Research",
+    "authors": [
+      "Prasanna Porwal",
+      "Samiksha Pachade",
+      "Ravi M. Kamble",
+      "Manesh Kokare",
+      "Girish Deshmukh",
+      "Vivek Sahasrabuddhe",
+      "Fabrice Mériaudeau"
+    ],
+    "source": "Data",
+    "year": 2018,
+    "volume": "3",
+    "pages": "25",
+    "doi": "https://doi.org/10.3390/data3030025"
+  },
+  "https://doi.org/10.1016/j.ins.2019.06.011": {
+    "title": "Diagnostic assessment of deep learning algorithms for diabetic retinopathy screening",
+    "authors": [
+      "Tao Li",
+      "Yingqi Gao",
+      "Kai Wang",
+      "Song Guo",
+      "Hanruo Liu",
+      "Hong Kang"
+    ],
+    "source": "Information Sciences",
+    "year": 2019,
+    "volume": "501",
+    "pages": "511",
+    "doi": "https://doi.org/10.1016/j.ins.2019.06.011"
+  },
+  "https://doi.org/10.3390/data11020030": {
+    "title": "Refined IDRiD: An Enhanced Dataset for Diabetic Retinopathy Segmentation with Expert-Validated Annotations and Comprehensive Anatomical Context",
+    "authors": [
+      "Sakon Chankhachon",
+      "Supaporn Kansomkeat",
+      "Patama Bhurayanontachai",
+      "Sathit Intajag"
+    ],
+    "source": "Data",
+    "year": 2026,
+    "volume": "11",
+    "pages": "30",
+    "doi": "https://doi.org/10.3390/data11020030"
+  },
+  "https://doi.org/10.1016/j.bspc.2024.106700": {
+    "title": "MicroSeg: Multi-scale fusion learning for microaneurysms segmentation",
+    "authors": [
+      "Yun Jie Wu",
+      "Ge Jiao"
+    ],
+    "source": "Biomedical Signal Processing and Control",
+    "year": 2024,
+    "volume": "97",
+    "pages": "106700",
+    "doi": "https://doi.org/10.1016/j.bspc.2024.106700"
+  },
+  "https://doi.org/10.1038/s41598-026-53558-5": {
+    "title": "Retinal lesion annotation on fundus imaging: an interobserver variability study",
+    "authors": [
+      "Gabriel Lepetit-Aimon",
+      "Clément Playout",
+      "Marie Carole Boucher",
+      "Renaud Duval",
+      "Michael Henry Brent",
+      "Frédéric Lesage",
+      "Farida Cheriet"
+    ],
+    "source": "Scientific Reports",
+    "year": 2026,
+    "volume": "16",
+    "pages": "25020",
+    "doi": "https://doi.org/10.1038/s41598-026-53558-5"
+  },
+  "https://doi.org/10.1038/s41597-024-03739-6": {
+    "title": "MAPLES-DR: MESSIDOR Anatomical and Pathological Labels for Explainable Screening of Diabetic Retinopathy",
+    "authors": [
+      "Gabriel Lepetit-Aimon",
+      "Clément Playout",
+      "Marie Carole Boucher",
+      "Renaud Duval",
+      "Michael Henry Brent",
+      "Farida Cheriet"
+    ],
+    "source": "Scientific Data",
+    "year": 2024,
+    "volume": "11",
+    "pages": "914",
+    "doi": "https://doi.org/10.1038/s41597-024-03739-6"
+  }
+}
